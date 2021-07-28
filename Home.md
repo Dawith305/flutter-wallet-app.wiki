@@ -1,2 +1,2 @@
 Welcome to the flutter-wallet-app wiki!
-![Screenshot](wallet_app_screenshot.PNG)
+![Screenshot](https://github.com/Dawith305/flutter-wallet-app/blob/main/wallet_app_screenshot.PNG)
